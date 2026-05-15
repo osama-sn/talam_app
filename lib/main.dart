@@ -93,9 +93,9 @@ class _MyHomePageState extends State<MyHomePage> {
       ),
       body: Center(
         child: Column(
-          mainAxisAlignment: .center,
+          mainAxisAlignment:MainAxisAlignment.center,
           children: [
-            Text("app_name".tr(), style: theme.textTheme.displayLarge),
+            Text("app_name".tr(), style: theme.textTheme.displayMedium),
           ],
         ),
       ),
