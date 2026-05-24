@@ -1,4 +1,89 @@
 {
-    "app_name":"Ta'alam",
-    "app_bar_title":"Custom Page"
+    "app_name": "Taalam",
+    "login": "Login",
+    "welcome": "Welcome",
+    "auth": {
+        "errors": {
+            "something_went_wrong": "Something went wrong, please try again later",
+            "sign_out_failed": "Failed to sign out",
+            "reset_password_failed": "Failed to send reset password link",
+            "invalid_credentials": "Invalid login credentials",
+            "email_in_use": "This email is already registered",
+            "rate_limit_exceeded": "Too many requests. Please wait a while before trying again",
+            "invalid_otp": "Token has expired or is invalid",
+            "unexpected_error": "An unexpected error occurred",
+            "email_not_confirmed": "Email not confirmed"
+        },
+        "login": {
+            "title": "Welcome Back",
+            "subtitle": "Sign in to continue your learning journey",
+            "email_label": "Email",
+            "email_hint": "Enter your email",
+            "email_required": "Email is required",
+            "email_invalid": "Enter a valid email",
+            "password_label": "Password",
+            "password_hint": "Enter your password",
+            "password_required": "Password is required",
+            "password_length": "Password must be at least 6 characters",
+            "forgot_password": "Forgot Password?",
+            "login_button": "Login",
+            "no_account": "Don't have an account?",
+            "signup_link": "Sign Up"
+        },
+        "signup": {
+            "title": "Create Account",
+            "subtitle": "Start your journey with us today",
+            "name_label": "Full Name",
+            "name_hint": "Enter your full name",
+            "name_required": "Name is required",
+            "confirm_password_label": "Confirm Password",
+            "confirm_password_hint": "Repeat your password",
+            "password_mismatch": "Passwords do not match",
+            "register_button": "Register",
+            "already_have_account": "Already have an account?",
+            "login_link": "Login",
+            "role_title": "Choose Account Type",
+            "role_student": "Student",
+            "role_student_desc": "Learn new skills and access courses",
+            "role_tutor": "Tutor",
+            "role_tutor_desc": "Share your expertise and teach students",
+            "role_required_error": "Please select whether you are a Student or a Tutor"
+        },
+        "otp": {
+            "title": "Email Verification",
+            "subtitle": "We've sent a 6-digit code to {email}",
+            "code_label": "Verification Code",
+            "code_hint": "Enter 6-digit code",
+            "verify_button": "Verify",
+            "resend_button": "Resend Code",
+            "resend_in": "Resend in {seconds}s",
+            "invalid_code": "Invalid verification code",
+            "success": "Email verified successfully"
+        },
+        "password_strength": {
+            "weak": "Weak Password",
+            "medium": "Medium Password",
+            "strong": "Strong Password"
+        }
+    },
+    "student": {
+        "title": "Student Dashboard",
+        "welcome": "Welcome back, {name}!",
+        "my_courses": "My Courses",
+        "my_courses_desc": "View and access your enrolled courses",
+        "progress": "My Progress",
+        "progress_desc": "Track your learning achievements",
+        "schedule": "Class Schedule",
+        "schedule_desc": "Check your upcoming live sessions"
+    },
+    "instructor": {
+        "title": "Instructor Dashboard",
+        "welcome": "Welcome back, Coach {name}!",
+        "create_course": "Create Course",
+        "create_course_desc": "Design and publish a new course",
+        "my_students": "My Students",
+        "my_students_desc": "Manage and assist your enrolled students",
+        "analytics": "Performance Analytics",
+        "analytics_desc": "Track your ratings, feedback, and sales"
+    }
 }

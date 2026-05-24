@@ -1,0 +1,360 @@
+-- =====================================================
+-- EXTENSIONS
+-- =====================================================
+
+create extension if not exists "uuid-ossp";
+
+-- =====================================================
+-- ENUMS
+-- =====================================================
+
+create type public.user_role as enum (
+  'student',
+  'instructor',
+  'admin'
+);
+
+-- =====================================================
+-- PROFILES
+-- =====================================================
+
+create table public.profiles (
+
+  id uuid primary key
+  references auth.users(id)
+  on delete cascade,
+
+  email text unique not null,
+
+  full_name text,
+
+  username text unique,
+
+  avatar_url text,
+
+  bio text,
+
+  role public.user_role
+  default 'student',
+
+  is_verified boolean
+  default false,
+
+  created_at timestamptz
+  default now(),
+
+  updated_at timestamptz
+  default now()
+
+);
+
+-- =====================================================
+-- INTERESTS
+-- =====================================================
+
+create table public.interests (
+
+  id uuid primary key
+  default uuid_generate_v4(),
+
+  name text unique not null,
+
+  created_at timestamptz
+  default now()
+
+);
+
+-- =====================================================
+-- SKILLS
+-- =====================================================
+
+create table public.skills (
+
+  id uuid primary key
+  default uuid_generate_v4(),
+
+  name text unique not null,
+
+  created_at timestamptz
+  default now()
+
+);
+
+-- =====================================================
+-- PROFILE INTERESTS
+-- =====================================================
+
+create table public.profile_interests (
+
+  id uuid primary key
+  default uuid_generate_v4(),
+
+  profile_id uuid
+  references public.profiles(id)
+  on delete cascade,
+
+  interest_id uuid
+  references public.interests(id)
+  on delete cascade,
+
+  created_at timestamptz
+  default now(),
+
+  unique(profile_id, interest_id)
+
+);
+
+-- =====================================================
+-- PROFILE SKILLS
+-- =====================================================
+
+create table public.profile_skills (
+
+  id uuid primary key
+  default uuid_generate_v4(),
+
+  profile_id uuid
+  references public.profiles(id)
+  on delete cascade,
+
+  skill_id uuid
+  references public.skills(id)
+  on delete cascade,
+
+  created_at timestamptz
+  default now(),
+
+  unique(profile_id, skill_id)
+
+);
+
+-- =====================================================
+-- UPDATED_AT FUNCTION
+-- =====================================================
+
+create or replace function public.handle_updated_at()
+returns trigger
+language plpgsql
+as $$
+begin
+  new.updated_at = now();
+  return new;
+end;
+$$;
+
+-- =====================================================
+-- UPDATE TRIGGER
+-- =====================================================
+
+create trigger profiles_updated_at
+before update
+on public.profiles
+for each row
+execute procedure public.handle_updated_at();
+
+-- =====================================================
+-- AUTO CREATE PROFILE AFTER SIGNUP
+-- =====================================================
+
+create or replace function public.handle_new_user()
+returns trigger
+language plpgsql
+security definer
+set search_path = public
+as $$
+begin
+
+  insert into public.profiles (
+    id,
+    email,
+    full_name,
+    avatar_url,
+    role
+  )
+  values (
+    new.id,
+    new.email,
+    coalesce(
+      new.raw_user_meta_data->>'full_name',
+      'New User'
+    ),
+    new.raw_user_meta_data->>'avatar_url',
+    coalesce(
+      (new.raw_user_meta_data->>'role')::public.user_role,
+      'student'
+    )
+  );
+
+  return new;
+
+end;
+$$;
+
+create trigger on_auth_user_created
+after insert
+on auth.users
+for each row
+execute procedure public.handle_new_user();
+
+-- =====================================================
+-- ENABLE RLS
+-- =====================================================
+
+alter table public.profiles
+enable row level security;
+
+alter table public.interests
+enable row level security;
+
+alter table public.skills
+enable row level security;
+
+alter table public.profile_interests
+enable row level security;
+
+alter table public.profile_skills
+enable row level security;
+
+-- =====================================================
+-- PROFILES POLICIES
+-- =====================================================
+
+create policy "Profiles are viewable by everyone"
+on public.profiles
+for select
+using (true);
+
+create policy "Users can insert own profile"
+on public.profiles
+for insert
+with check (auth.uid() = id);
+
+create policy "Users can update own profile"
+on public.profiles
+for update
+using (auth.uid() = id);
+
+-- =====================================================
+-- INTERESTS POLICIES
+-- =====================================================
+
+create policy "Anyone can view interests"
+on public.interests
+for select
+using (true);
+
+-- =====================================================
+-- SKILLS POLICIES
+-- =====================================================
+
+create policy "Anyone can view skills"
+on public.skills
+for select
+using (true);
+
+-- =====================================================
+-- PROFILE INTERESTS POLICIES
+-- =====================================================
+
+create policy "Users can view profile interests"
+on public.profile_interests
+for select
+using (true);
+
+create policy "Users can manage own interests"
+on public.profile_interests
+for all
+using (auth.uid() = profile_id);
+
+-- =====================================================
+-- PROFILE SKILLS POLICIES
+-- =====================================================
+
+create policy "Users can view profile skills"
+on public.profile_skills
+for select
+using (true);
+
+create policy "Users can manage own skills"
+on public.profile_skills
+for all
+using (auth.uid() = profile_id);
+
+-- =====================================================
+-- INDEXES
+-- =====================================================
+
+create index idx_profile_interests_profile
+on public.profile_interests(profile_id);
+
+create index idx_profile_skills_profile
+on public.profile_skills(profile_id);
+
+-- =====================================================
+-- STORAGE BUCKETS
+-- =====================================================
+
+insert into storage.buckets (id, name, public)
+values
+('avatars', 'avatars', true);
+
+-- =====================================================
+-- SEED INTERESTS
+-- =====================================================
+
+insert into public.interests (name)
+values
+
+('Mobile Development'),
+('Web Development'),
+('Artificial Intelligence'),
+('Cyber Security'),
+('UI/UX Design'),
+('Data Science'),
+('Game Development'),
+('DevOps'),
+('Cloud Computing'),
+('Software Engineering'),
+('Backend Development'),
+('Frontend Development'),
+('Machine Learning'),
+('Data Engineering');
+
+-- =====================================================
+-- SEED SKILLS
+-- =====================================================
+
+insert into public.skills (name)
+values
+
+('Flutter'),
+('React'),
+('Next.js'),
+('Node.js'),
+('TypeScript'),
+('Python'),
+('Django'),
+('FastAPI'),
+('Java'),
+('Kotlin'),
+('Swift'),
+('Docker'),
+('Kubernetes'),
+('AWS'),
+('Linux'),
+('PostgreSQL'),
+('MongoDB'),
+('TensorFlow'),
+('PyTorch'),
+('Figma'),
+('Supabase');
+
+
+----------------------------
+AUTH OTP 
+----------------------------
+<h2>Verify your account</h2>
+
+<p>Your verification code is:</p>
+
+<h1>{{ .Token }}</h1>
