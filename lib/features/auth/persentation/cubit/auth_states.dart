@@ -43,5 +43,6 @@ class AuthStates extends BaseState {
     isAuthenticated,
     isEmailVerified,
     failure,
+    
   ];
 }
