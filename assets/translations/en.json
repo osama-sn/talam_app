@@ -30,6 +30,36 @@
             "no_account": "Don't have an account?",
             "signup_link": "Sign Up"
         },
+        "forgot": {
+            "title": "Forgot Password",
+            "heading": "Reset Password",
+            "subtitle": "Enter your email and we will send a 6-digit verification code.",
+            "sent_title": "Check Your Email",
+            "sent_subtitle": "We sent a verification code to your email.",
+            "send_button": "Send OTP",
+            "back_to_login": "Back to Login",
+            "otp_sent": "OTP sent to your email",
+            "otp_verified": "OTP verified successfully",
+            "otp_title": "Verify OTP",
+            "otp_subtitle": "Enter the 6-digit code sent to {email}"
+        },
+        "new_password": {
+            "app_bar": "New Password",
+            "title": "Create New Password",
+            "subtitle": "Your new password must be different from previous used passwords.",
+            "new_label": "New Password",
+            "new_hint": "Enter new password",
+            "confirm_label": "Confirm Password",
+            "confirm_hint": "Repeat new password",
+            "update_button": "Update Password",
+            "return_login": "Cancel and Return to Login",
+            "rule_length": "Minimum 8 characters long",
+            "rule_special": "At least one special character",
+            "rule_case": "Include both uppercase and lowercase",
+            "min_length_error": "Password must be at least 8 characters",
+            "case_error": "Password must include uppercase and lowercase letters",
+            "success": "Password updated successfully"
+        },
         "signup": {
             "title": "Create Account",
             "subtitle": "Start your journey with us today",
@@ -84,6 +114,255 @@
         "my_students": "My Students",
         "my_students_desc": "Manage and assist your enrolled students",
         "analytics": "Performance Analytics",
-        "analytics_desc": "Track your ratings, feedback, and sales"
+        "analytics_desc": "Track your ratings, feedback, and sales",
+        "home": {
+            "brand": "EduManage",
+            "default_name": "Alex Harrison",
+            "welcome_back": "WELCOME BACK",
+            "notifications": "Notifications",
+            "quick_actions": "Quick Actions",
+            "recent_enrollments": "Recent Enrollments",
+            "latest_reviews": "Latest Reviews",
+            "see_all": "See All",
+            "enrolled_in": "Enrolled in ",
+            "stats": {
+                "total_students": "Total Students",
+                "active_courses": "Active Courses"
+            },
+            "actions": {
+                "new_course": "New Course",
+                "analytics": "Analytics",
+                "student_crm": "Student CRM",
+                "curriculum": "Curriculum",
+                "other": "Other"
+            },
+            "times": {
+                "two_minutes": "2m ago",
+                "fifteen_minutes": "15m ago",
+                "one_hour": "1h ago"
+            },
+            "enrollments": {
+                "sophie": {
+                    "name": "Sophie Miller",
+                    "course": "Advanced UX Design"
+                },
+                "marcus": {
+                    "name": "Marcus Chen",
+                    "course": "UI Foundations"
+                },
+                "elena": {
+                    "name": "Elena Rodriguez",
+                    "course": "Mobile Design Systems"
+                }
+            },
+            "reviews": {
+                "david": {
+                    "name": "David Brown",
+                    "course": "Advanced UX",
+                    "message": "This course completely changed how I think about user psychology. Highly recommended."
+                },
+                "lisa": {
+                    "name": "Lisa Park",
+                    "course": "UI Foundations",
+                    "message": "Excellent structure and very clear examples. A lot from Section 2."
+                }
+            },
+            "nav": {
+                "home": "Home",
+                "analytics": "Analytics",
+                "courses": "Courses",
+                "students": "Students"
+            },
+            "language": "Change language"
+        },
+        "courses": {
+            "title": "My Courses",
+            "manage_curriculum": "Manage Curriculum",
+            "active_count": "You have {count} active courses",
+            "templates": "Templates",
+            "status_all": "All",
+            "status_published": "Published",
+            "status_draft": "Draft",
+            "status_review": "Review",
+            "status_new": "New",
+            "delete": "Delete",
+            "edit_course": "Edit Course",
+            "continue_editing": "Continue Editing",
+            "lessons": "Lessons",
+            "students_label": "Students",
+            "rating_label": "Rating",
+            "new_label": "New",
+            "latest": "Latest",
+            "most_students": "Most Students",
+            "highest_rated": "Highest Rated",
+            "revenue": "Revenue",
+            "free_label": "Free",
+            "search_hint": "Search Courses...",
+            "no_courses": "No courses found",
+            "create_course_title": "Create New Course",
+            "create_course_desc": "Start designing your curriculum from scratch",
+            "use_template_title": "Use Template",
+            "use_template_desc": "Choose from a pre-made high quality outline",
+            "import_course_title": "Import Course",
+            "import_course_desc": "Upload an existing external course structure",
+            "action_edit": "Edit",
+            "action_analytics": "Analytics",
+            "action_duplicate": "Duplicate",
+            "action_archive": "Archive",
+            "action_delete": "Delete",
+            "ready_title": "Ready for more?",
+            "ready_subtitle": "Create a new course to reach more students globally.",
+            "items": {
+                "marketing": {
+                    "title": "Mastering Digital Marketing: From Zero to Hero"
+                },
+                "react": {
+                    "title": "Advanced React Architecture & Design"
+                },
+                "uiux": {
+                    "title": "UI/UX Principles for Mobile Applications"
+                },
+                "datascience": {
+                    "title": "Data Science Foundations with Python"
+                }
+            },
+            "times": {
+                "two_days": "2 days ago",
+                "one_week": "1 week ago",
+                "five_hours": "5 hours ago",
+                "three_days": "3 days ago"
+            }
+        },
+        "create_course": {
+            "title": "Create Course",
+            "step_label": "STEP {current} OF {total}",
+            "step_general_info": "General Info",
+            "step_content": "Content",
+            "step_pricing": "Pricing",
+            "basic_info": {
+                "title": "Basic Information",
+                "subtitle": "Define the core metadata for your course.",
+                "course_title_label": "Course Title",
+                "course_title_hint": "e.g. Master Digital Illustration with Procreate",
+                "course_title_helper": "Give your course a catchy name students can find.",
+                "short_description_label": "Short Description",
+                "short_description_hint": "Briefly explain what makes this course unique..."
+            },
+            "media": {
+                "title": "Course Media",
+                "subtitle": "A great thumbnail increases enrollment by 40%.",
+                "upload_label": "Upload Course Thumbnail",
+                "upload_hint": "Recommended size: 1280x720px. JPG, PNG, or WebP. Max 5MB."
+            },
+            "category": {
+                "title": "Category & Difficulty",
+                "subtitle": "Help students find your course in the right filters.",
+                "category_label": "Course Category",
+                "category_hint": "Select a category",
+                "difficulty_label": "Difficulty Level",
+                "beginner": "Beginner",
+                "intermediate": "Intermediate",
+                "advanced": "Advanced",
+                "all_levels": "All Levels"
+            },
+            "goals": {
+                "title": "Learning Goals",
+                "subtitle": "State the specific outcomes for your students.",
+                "what_learn_label": "What students will learn",
+                "requirements_label": "Requirements",
+                "add_item": "Add Item",
+                "goal_1": "Understand core UI/UX principles",
+                "goal_2": "Build a professional portfolio",
+                "requirement_1": "Laptop with 8GB RAM minimum"
+            },
+            "pricing": {
+                "title": "Course Pricing",
+                "subtitle": "Set a price for your course or make it free for everyone.",
+                "is_free_label": "This is a free course",
+                "price_label": "Course Price ($)",
+                "price_hint": "e.g. 19.99",
+                "price_required": "Please enter a valid price",
+                "price_invalid": "Price must be a positive number"
+            },
+            "next_button": "Next",
+            "back_button": "Back",
+            "publish_course": "Publish Course",
+            "success": "Course created successfully!",
+            "validation": {
+                "title_required": "Course title is required",
+                "category_required": "Please select a category",
+                "price_required": "Please enter a valid price",
+                "price_invalid": "Price must be a positive number",
+                "description_required": "Course description is required",
+                "objectives_required": "At least one learning goal is required",
+                "requirements_required": "At least one requirement is required"
+            }
+        },
+        "course_content": {
+            "title": "Course Content",
+            "lessons_completed": "{completed} of {total} lessons completed",
+            "add_section": "Add Section",
+            "preview": "Preview",
+            "add_lesson": "Add Lesson",
+            "drag_hint": "Drag handles to reorder sections and lessons.",
+            "video": "Video",
+            "quiz": "Quiz",
+            "article": "Article",
+            "section_title_hint": "Enter section title...",
+            "lesson_title_label": "Lesson Title",
+            "lesson_title_hint": "Enter lesson title...",
+            "youtube_url_label": "YouTube URL",
+            "youtube_url_hint": "Enter YouTube video link...",
+            "cancel": "Cancel",
+            "add": "Add",
+            "module_label": "Module {number}: {name}",
+            "edit": "Edit",
+            "delete": "Delete",
+            "modules": {
+                "design_fundamentals": "Design Fundamentals",
+                "advanced_layouts": "Advanced Layouts",
+                "prototyping": "Prototyping"
+            },
+            "lessons": {
+                "intro_ui": "Introduction to UI Desi...",
+                "color_theory": "Color Theory & Harmo...",
+                "design_quiz": "Design Principles Quiz"
+            }
+        },
+        "lesson": {
+            "title": "Lesson Details",
+            "section_label": "Section",
+            "details_title": "Lesson Information",
+            "details_subtitle": "Define the basic details of this lesson.",
+            "lesson_title_label": "Lesson Title",
+            "lesson_title_hint": "e.g. Introduction to Variables",
+            "video_title": "Video Content",
+            "video_subtitle": "Add a YouTube video link for this lesson.",
+            "youtube_url_label": "YouTube URL",
+            "youtube_url_hint": "https://youtube.com/watch?v=...",
+            "youtube_url_required": "YouTube URL is required",
+            "thumbnail_preview": "Thumbnail Preview",
+            "duration_label": "Duration (seconds)",
+            "duration_hint": "e.g. 360",
+            "settings_title": "Lesson Settings",
+            "settings_subtitle": "Configure visibility and access options.",
+            "is_preview_label": "Free Preview",
+            "is_preview_hint": "Allow non-enrolled students to watch this lesson for free.",
+            "save_button": "Save Lesson"
+        }
+    },
+    "interests": {
+        "title": "Interests",
+        "heading": "Choose Your Interests",
+        "subtitle": "Pick the topics you want to learn or teach. We will use them to personalize your experience.",
+        "selected_count": "{count} selected",
+        "save": "Save Interests",
+        "skip": "Skip",
+        "saved": "Your interests were saved",
+        "dashboard_desc": "Update your learning topics",
+        "empty_title": "No interests yet",
+        "empty_message": "There are no interests available right now.",
+        "no_user_title": "Sign in required",
+        "no_user_message": "Please sign in before choosing interests."
     }
 }

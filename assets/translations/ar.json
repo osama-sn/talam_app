@@ -30,6 +30,36 @@
             "no_account": "ليس لديك حساب؟",
             "signup_link": "إنشاء حساب"
         },
+        "forgot": {
+            "title": "نسيت كلمة المرور",
+            "heading": "استعادة كلمة المرور",
+            "subtitle": "أدخل بريدك الإلكتروني وسنرسل لك رمز تحقق مكوناً من 6 أرقام.",
+            "sent_title": "تحقق من بريدك الإلكتروني",
+            "sent_subtitle": "أرسلنا رمز التحقق إلى بريدك الإلكتروني.",
+            "send_button": "إرسال رمز التحقق",
+            "back_to_login": "العودة إلى تسجيل الدخول",
+            "otp_sent": "تم إرسال رمز التحقق إلى بريدك الإلكتروني",
+            "otp_verified": "تم التحقق من الرمز بنجاح",
+            "otp_title": "تحقق من الرمز",
+            "otp_subtitle": "أدخل الرمز المكون من 6 أرقام المرسل إلى {email}"
+        },
+        "new_password": {
+            "app_bar": "كلمة مرور جديدة",
+            "title": "إنشاء كلمة مرور جديدة",
+            "subtitle": "يجب أن تكون كلمة المرور الجديدة مختلفة عن كلمات المرور السابقة.",
+            "new_label": "كلمة المرور الجديدة",
+            "new_hint": "أدخل كلمة المرور الجديدة",
+            "confirm_label": "تأكيد كلمة المرور",
+            "confirm_hint": "كرر كلمة المرور الجديدة",
+            "update_button": "تحديث كلمة المرور",
+            "return_login": "إلغاء والعودة إلى تسجيل الدخول",
+            "rule_length": "لا تقل عن 8 أحرف",
+            "rule_special": "تحتوي على رمز خاص واحد على الأقل",
+            "rule_case": "تحتوي على أحرف كبيرة وصغيرة",
+            "min_length_error": "يجب أن تكون كلمة المرور 8 أحرف على الأقل",
+            "case_error": "يجب أن تحتوي كلمة المرور على أحرف كبيرة وصغيرة",
+            "success": "تم تحديث كلمة المرور بنجاح"
+        },
         "signup": {
             "title": "إنشاء حساب جديد",
             "subtitle": "ابدأ رحلتك معنا اليوم",
@@ -84,6 +114,255 @@
         "my_students": "طلابي",
         "my_students_desc": "إدارة ومساعدة الطلاب المسجلين لديك",
         "analytics": "تحليلات الأداء",
-        "analytics_desc": "تتبع تقييماتك، التعليقات، والمبيعات"
+        "analytics_desc": "تتبع تقييماتك، التعليقات، والمبيعات",
+        "home": {
+            "brand": "إديو مانج",
+            "default_name": "أليكس هاريسون",
+            "welcome_back": "مرحباً بعودتك",
+            "notifications": "الإشعارات",
+            "quick_actions": "إجراءات سريعة",
+            "recent_enrollments": "آخر التسجيلات",
+            "latest_reviews": "أحدث المراجعات",
+            "see_all": "عرض الكل",
+            "enrolled_in": "سجل في ",
+            "stats": {
+                "total_students": "إجمالي الطلاب",
+                "active_courses": "الدورات النشطة"
+            },
+            "actions": {
+                "new_course": "دورة جديدة",
+                "analytics": "التحليلات",
+                "student_crm": "إدارة الطلاب",
+                "curriculum": "المنهج",
+                "other": "المزيد"
+            },
+            "times": {
+                "two_minutes": "منذ دقيقتين",
+                "fifteen_minutes": "منذ 15 دقيقة",
+                "one_hour": "منذ ساعة"
+            },
+            "enrollments": {
+                "sophie": {
+                    "name": "صوفي ميلر",
+                    "course": "تصميم تجربة المستخدم المتقدم"
+                },
+                "marcus": {
+                    "name": "ماركوس تشين",
+                    "course": "أساسيات واجهة المستخدم"
+                },
+                "elena": {
+                    "name": "إيلينا رودريغيز",
+                    "course": "أنظمة تصميم تطبيقات الجوال"
+                }
+            },
+            "reviews": {
+                "david": {
+                    "name": "ديفيد براون",
+                    "course": "تجربة المستخدم المتقدمة",
+                    "message": "هذه الدورة غيرت تماماً طريقة تفكيري في نفسية المستخدم. أنصح بها بشدة."
+                },
+                "lisa": {
+                    "name": "ليزا بارك",
+                    "course": "أساسيات واجهة المستخدم",
+                    "message": "تنظيم ممتاز وأمثلة واضحة جداً. استفدت كثيراً من القسم الثاني."
+                }
+            },
+            "nav": {
+                "home": "الرئيسية",
+                "analytics": "التحليلات",
+                "courses": "الدورات",
+                "students": "الطلاب"
+            },
+            "language": "تغيير اللغة"
+        },
+        "courses": {
+            "title": "دوراتي",
+            "manage_curriculum": "إدارة المنهج",
+            "active_count": "لديك {count} دورات نشطة",
+            "templates": "القوالب",
+            "status_all": "الكل",
+            "status_published": "منشورة",
+            "status_draft": "مسودة",
+            "status_review": "قيد المراجعة",
+            "status_new": "جديد",
+            "delete": "حذف",
+            "edit_course": "تعديل الدورة",
+            "continue_editing": "متابعة التعديل",
+            "lessons": "دروس",
+            "students_label": "طالب",
+            "rating_label": "تقييم",
+            "new_label": "جديد",
+            "latest": "أحدث",
+            "most_students": "أكثر الطلاب",
+            "highest_rated": "أعلى تقييم",
+            "revenue": "الأرباح",
+            "free_label": "مجاني",
+            "search_hint": "ابحث عن الكورسات...",
+            "no_courses": "لم يتم العثور على كورسات",
+            "create_course_title": "إنشاء دورة جديدة",
+            "create_course_desc": "ابدأ تصميم المنهج الخاص بك من الصفر",
+            "use_template_title": "استخدام قالب",
+            "use_template_desc": "اختر من هيكل مخطط جاهز وعالي الجودة",
+            "import_course_title": "استيراد دورة",
+            "import_course_desc": "قم برفع بنية كورس خارجية موجودة بالفعل",
+            "action_edit": "تعديل",
+            "action_analytics": "التحليلات",
+            "action_duplicate": "تكرار",
+            "action_archive": "أرشفة",
+            "action_delete": "حذف",
+            "ready_title": "جاهز للمزيد؟",
+            "ready_subtitle": "أنشئ دورة جديدة لتصل إلى المزيد من الطلاب حول العالم.",
+            "items": {
+                "marketing": {
+                    "title": "احتراف التسويق الرقمي: من الصفر إلى الاحتراف"
+                },
+                "react": {
+                    "title": "بنية وتصميم ريأكت المتقدمة"
+                },
+                "uiux": {
+                    "title": "مبادئ تجربة وواجهة المستخدم لتطبيقات الجوال"
+                },
+                "datascience": {
+                    "title": "أساسيات علم البيانات باستخدام بايثون"
+                }
+            },
+            "times": {
+                "two_days": "منذ يومين",
+                "one_week": "منذ أسبوع",
+                "five_hours": "منذ 5 ساعات",
+                "three_days": "منذ 3 أيام"
+            }
+        },
+        "create_course": {
+            "title": "إنشاء دورة",
+            "step_label": "الخطوة {current} من {total}",
+            "step_general_info": "معلومات عامة",
+            "step_content": "المحتوى",
+            "step_pricing": "التسعير",
+            "basic_info": {
+                "title": "المعلومات الأساسية",
+                "subtitle": "حدد البيانات الأساسية للدورة.",
+                "course_title_label": "عنوان الدورة",
+                "course_title_hint": "مثال: احتراف الرسم الرقمي باستخدام بروكرييت",
+                "course_title_helper": "اختر اسماً جذاباً يسهل على الطلاب إيجاده.",
+                "short_description_label": "وصف مختصر",
+                "short_description_hint": "اشرح بإيجاز ما يميز هذه الدورة..."
+            },
+            "media": {
+                "title": "وسائط الدورة",
+                "subtitle": "صورة مصغرة مميزة تزيد التسجيل بنسبة 40%.",
+                "upload_label": "رفع صورة مصغرة للدورة",
+                "upload_hint": "الحجم الموصى به: 1280×720 بكسل. JPG أو PNG أو WebP. الحد الأقصى 5 ميجا."
+            },
+            "category": {
+                "title": "الفئة والمستوى",
+                "subtitle": "ساعد الطلاب في العثور على دورتك في الفلاتر المناسبة.",
+                "category_label": "فئة الدورة",
+                "category_hint": "اختر فئة",
+                "difficulty_label": "مستوى الصعوبة",
+                "beginner": "مبتدئ",
+                "intermediate": "متوسط",
+                "advanced": "متقدم",
+                "all_levels": "جميع المستويات"
+            },
+            "goals": {
+                "title": "أهداف التعلم",
+                "subtitle": "حدد النتائج المتوقعة لطلابك.",
+                "what_learn_label": "ماذا سيتعلم الطلاب",
+                "requirements_label": "المتطلبات",
+                "add_item": "إضافة عنصر",
+                "goal_1": "فهم مبادئ تصميم UI/UX الأساسية",
+                "goal_2": "بناء معرض أعمال احترافي",
+                "requirement_1": "جهاز لابتوب بذاكرة 8 جيجا على الأقل"
+            },
+            "pricing": {
+                "title": "تسعير الدورة",
+                "subtitle": "حدد سعراً لدورتك أو اجعلها مجانية للجميع.",
+                "is_free_label": "هذه دورة مجانية",
+                "price_label": "سعر الدورة ($)",
+                "price_hint": "مثال: 19.99",
+                "price_required": "يرجى إدخال سعر صالح",
+                "price_invalid": "يجب أن يكون السعر رقماً موجباً"
+            },
+            "next_button": "التالي",
+            "back_button": "السابق",
+            "publish_course": "نشر الدورة",
+            "success": "تم إنشاء الدورة بنجاح!",
+            "validation": {
+                "title_required": "عنوان الدورة مطلوب",
+                "category_required": "يرجى اختيار فئة",
+                "price_required": "يرجى إدخال سعر صالح",
+                "price_invalid": "يجب أن يكون السعر رقماً موجباً",
+                "description_required": "وصف الدورة مطلوب",
+                "objectives_required": "مطلوب هدف تعليمي واحد على الأقل",
+                "requirements_required": "مطلب واحد على الأقل مطلوب"
+            }
+        },
+        "course_content": {
+            "title": "محتوى الدورة",
+            "lessons_completed": "{completed} من {total} درس مكتمل",
+            "add_section": "إضافة قسم",
+            "preview": "معاينة",
+            "add_lesson": "إضافة درس",
+            "drag_hint": "اسحب المقابض لإعادة ترتيب الأقسام والدروس.",
+            "video": "فيديو",
+            "quiz": "اختبار",
+            "article": "مقال",
+            "section_title_hint": "أدخل عنوان القسم...",
+            "lesson_title_label": "عنوان الدرس",
+            "lesson_title_hint": "أدخل عنوان الدرس...",
+            "youtube_url_label": "رابط اليوتيوب",
+            "youtube_url_hint": "أدخل رابط فيديو اليوتيوب...",
+            "cancel": "إلغاء",
+            "add": "إضافة",
+            "module_label": "الوحدة {number}: {name}",
+            "edit": "تعديل",
+            "delete": "حذف",
+            "modules": {
+                "design_fundamentals": "أساسيات التصميم",
+                "advanced_layouts": "التخطيطات المتقدمة",
+                "prototyping": "النماذج الأولية"
+            },
+            "lessons": {
+                "intro_ui": "مقدمة في تصميم الواج...",
+                "color_theory": "نظرية الألوان والتنا...",
+                "design_quiz": "اختبار مبادئ التصميم"
+            }
+        },
+        "lesson": {
+            "title": "تفاصيل الدرس",
+            "section_label": "القسم",
+            "details_title": "معلومات الدرس",
+            "details_subtitle": "حدد البيانات الأساسية لهذا الدرس.",
+            "lesson_title_label": "عنوان الدرس",
+            "lesson_title_hint": "مثال: مقدمة في المتغيرات",
+            "video_title": "محتوى الفيديو",
+            "video_subtitle": "أضف رابط فيديو يوتيوب لهذا الدرس.",
+            "youtube_url_label": "رابط اليوتيوب",
+            "youtube_url_hint": "https://youtube.com/watch?v=...",
+            "youtube_url_required": "رابط اليوتيوب مطلوب",
+            "thumbnail_preview": "معاينة الصورة المصغرة",
+            "duration_label": "المدة (بالثواني)",
+            "duration_hint": "مثال: 360",
+            "settings_title": "إعدادات الدرس",
+            "settings_subtitle": "تكوين خيارات الظهور والوصول.",
+            "is_preview_label": "معاينة مجانية",
+            "is_preview_hint": "السماح للطلاب غير المسجلين بمشاهدة هذا الدرس مجاناً.",
+            "save_button": "حفظ الدرس"
+        }
+    },
+    "interests": {
+        "title": "Interests",
+        "heading": "Choose Your Interests",
+        "subtitle": "Pick the topics you want to learn or teach. We will use them to personalize your experience.",
+        "selected_count": "{count} selected",
+        "save": "Save Interests",
+        "skip": "Skip",
+        "saved": "Your interests were saved",
+        "dashboard_desc": "Update your learning topics",
+        "empty_title": "No interests yet",
+        "empty_message": "There are no interests available right now.",
+        "no_user_title": "Sign in required",
+        "no_user_message": "Please sign in before choosing interests."
     }
 }
